@@ -1,0 +1,12 @@
+{
+  "name": "hola-mundo-devops",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplicación web Hola Mundo para la práctica 9 de DevOps.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
